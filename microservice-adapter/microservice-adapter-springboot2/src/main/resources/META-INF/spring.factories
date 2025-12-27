@@ -1,0 +1,4 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.yuanrong.m2s.springboot2.config.FunctionAutoConfiguration,\
+com.yuanrong.m2s.springboot2.config.FunctionServletAutoConfiguration
+org.springframework.boot.env.EnvironmentPostProcessor=com.yuanrong.m2s.springboot2.config.YrConfigEnvironmentPostProcessor

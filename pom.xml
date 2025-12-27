@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.yuanrong.m2s</groupId>
+    <artifactId>microservice</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <name>microservice-parent</name>
+
+    <modules>
+        <module>microservice-runtime</module>
+        <module>microservice-adapter</module>
+        <module>microservice-function</module>
+        <module>microservice-sdk</module>
+        <module>microservice-refresh</module>
+    </modules>
+
+    <properties>
+        <java.version>1.8</java.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+
+        <apache-commons3.version>3.18.0</apache-commons3.version>
+        <activation.version>1.1.1</activation.version>
+        <cxf.version>3.5.5</cxf.version>
+        <gson.version>2.11.0</gson.version>
+        <httpclient.version>5.4.3</httpclient.version>
+        <hibernate-validator.version>6.2.1.Final</hibernate-validator.version>
+        <jackson-databind.version>2.17.2</jackson-databind.version>
+        <jackson-modules.version>2.16.2</jackson-modules.version>
+        <jackson-jaxrs-providers.version>2.15.2</jackson-jaxrs-providers.version>
+        <junit.version>4.13.2</junit.version>
+        <lombok.version>1.18.36</lombok.version>
+        <log4j.version>2.23.1</log4j.version>
+        <mockito2.verson>2.0.9</mockito2.verson>
+        <spring-boot.version>2.7.18</spring-boot.version>
+        <assertj.version>3.20.2</assertj.version>
+        <runtime-sdk-fg.version>0.6.1</runtime-sdk-fg.version>
+        <servlet.version>4.0.4</servlet.version>
+        <slf4j.version>1.7.36</slf4j.version>
+        <validation-api.version>2.0.1.Final</validation-api.version>
+        <commons.io.version>2.16.1</commons.io.version>
+        <spring.version>5.3.39</spring.version>
+        <datasystem.version>0.6.3</datasystem.version>
+        <datasystem.api.name>datasystem</datasystem.api.name>
+        <apache-fileupload.version>1.6.0</apache-fileupload.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+            <version>${apache-commons3.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>${gson.version}</version>
+        </dependency>
+
+        <!-- Test -->
+        <dependency>
+            <groupId>org.powermock</groupId>
+            <artifactId>powermock-module-junit4</artifactId>
+            <version>${mockito2.verson}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.powermock</groupId>
+            <artifactId>powermock-api-mockito2</artifactId>
+            <version>${mockito2.verson}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <version>${assertj.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- 多模块配置覆盖率配置 -->
+            <plugin>
+                <groupId>org.jacoco</groupId>
+                <artifactId>jacoco-maven-plugin</artifactId>
+                <version>0.8.5</version>
+                <executions>
+                    <execution>
+                        <id>prepare-agent</id>
+                        <goals>
+                            <goal>prepare-agent</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>

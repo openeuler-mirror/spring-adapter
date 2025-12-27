@@ -1,0 +1,95 @@
+{
+    "base64Encoded": false,
+    "body": "{\"command\":\"sendToAny\",\"event\":\"E_TASK_REQUEST\",\"fromApplicationName\":\"litejob_pur\",\"fromInstanceId\":\"48864912-0449-4c51-8c7d-4ffbf0b862c2\",\"payload\":\"{\\\"data\\\":\\\"{\\\\\\\"litejobCurrentExecuteTime\\\\\\\":1683717469254,\\\\\\\"X-UNIT-CODE\\\\\\\":\\\\\\\"0021\\\\\\\",\\\\\\\"litejobLastExecuteTime\\\\\\\":1683717109253,\\\\\\\"day\\\\\\\":\\\\\\\"30\\\\\\\"}\\\",\\\"executablePath\\\":\\\"acCore#class.path#executeOnTime\\\",\\\"jobId\\\":\\\"1080454591617155072\\\",\\\"jobName\\\":\\\"innerJob\\\",\\\"map\\\":{},\\\"restUrl\\\":\\\"ClearSnapshotDataJob\\\",\\\"scheduleId\\\":\\\"862280552290902016\\\",\\\"status\\\":0,\\\"taskId\\\":\\\"1080454591617155074\\\",\\\"taskName\\\":\\\"innerTask\\\",\\\"timeout\\\":1800000,\\\"userId\\\":\\\"userId\\\"}\",\"toApplicationName\":\"test\"}",
+    "headers": {
+        "x-trigger-type": [
+            "mqs"
+        ],
+        "content-length": [
+            "738"
+        ],
+        "reconsumetimes": [
+            "0"
+        ],
+        "flag": [
+            "0"
+        ],
+        "x-cluster": [
+            "cn-southwest-1"
+        ],
+        "destinationdc": [
+            ""
+        ],
+        "messageid": [
+            "4ddbeb7be3474278a08fad0186adc504"
+        ],
+        "batchmessageid": [
+            ""
+        ],
+        "host": [
+            "backserver"
+        ],
+        "connection": [
+            "close"
+        ],
+        "content-type": [
+            "application/json; charset=UTF-8"
+        ],
+        "transactioncheckimmunityseconds": [
+            "-1"
+        ],
+        "x-request-id": [
+            "async20230510C55D75FD41A41F79A54F3E433951E913"
+        ],
+        "receipthandle": [
+            ""
+        ],
+        "businessid": [
+            "1080454591617155072"
+        ],
+        "messagegroupid": [
+            ""
+        ],
+        "x-service-name": [
+            "x-service-name"
+        ],
+        "x-forwarded-for": [
+            "x-forwarded-for"
+        ],
+        "tags": [
+            "x-real-ip"
+        ],
+        "x-real-ip": [
+            "x-real-ip"
+        ],
+        "delaytimelevel": [
+            "0"
+        ],
+        "x-trigger-stage": [
+            "true"
+        ],
+        "borntimestamp": [
+            "1683717469266"
+        ],
+        "storetimestamp": [
+            "1683717469267"
+        ],
+        "destinationzone": [
+            ""
+        ],
+        "x-livedata-invoke-async": [
+            "true"
+        ],
+        "topic": [
+            "topic"
+        ],
+        "properties": [
+            "{\"security_zone\":\"INT\",\"x-alb-gray\":\"pro\",\"x-need-reply\":\"false\",\"sys_destination_zone\":\"GREEN\",\"x-alb-gray-really\":\"pro\",\"X-UNISTAR-JALOR-SPAN\":\"{\\\"x-spanid\\\":\\\"cca12cf1-3a67-4388-9f46-89ea6d78019d\\\",\\\"x-tracerid\\\":\\\"cca12cf1-3a67-4388-9f46-89ea6d78019d\\\",\\\"x-clientip\\\":\\\"x-clientip\\\"}\",\"client_ip_address\":\"client_ip_address\",\"sys_dc\":\"EDC\",\"x-tracerid\":\"6f1e6e9e-48c6-4103-9f57-9da7ecf49669\",\"sys_destination_dc\":\"EDC\",\"rmq_msg_id\":\"07C59B30000168A4DCC6327D40521DD4\",\"sw8-x\":\"0-1683717469266\",\"sys_zone\":\"GREEN\",\"x-msg-id\":\"2524d4dd-98ce-4ddb-9c1e-192ddf0bc433\",\"sw8\":\"sw8\",\"msg_born_time\":\"1683717469257\",\"UNIQ_KEY\":\"UNIQ_KEY\",\"app_id\":\"app_id\"}"
+        ],
+        "user-agent": [
+            "Apache-HttpAsyncClient/4.1.5 (Java/1.8.0_212)"
+        ]
+    },
+    "httpMethod": "POST",
+    "queryStringParameters": {}
+}
