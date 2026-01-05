@@ -1,0 +1,79 @@
+/*
+ * Copyright (c) Huawei Technologies Co., Ltd. 2025. All rights reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.yuanrong.m2s.runtime.yr;
+
+import com.services.runtime.Context;
+import com.yuanrong.m2s.runtime.api.FunctionContext;
+import com.yuanrong.m2s.runtime.api.FunctionLogger;
+
+/**
+ * FunctionGraphContext
+ *
+ * @since 2022/9/29
+ */
+public class YuanRongContext implements FunctionContext<Context> {
+    private final Context context;
+
+    public YuanRongContext(Context context) {
+        this.context = context;
+    }
+
+    @Override
+    public Context getOrigin() {
+        return this.context;
+    }
+
+    @Override
+    public FunctionLogger getLogger() {
+        throw new UnsupportedOperationException("Yuanrong 2.2 does not support function logger");
+    }
+
+    @Override
+    public String getInvokeID() {
+        return this.context.getInvokeID();
+    }
+
+    @Override
+    public String getTraceID() {
+        return this.context.getTraceID();
+    }
+
+    @Override
+    public String getUserData(String key) {
+        return this.context.getUserData(key);
+    }
+
+    @Override
+    public String getReqStreamName() {
+        return null;
+    }
+
+    @Override
+    public String getRespStreamName() {
+        return null;
+    }
+
+    @Override
+    public String getFrontendResponseStreamName() {
+        return null;
+    }
+
+    @Override
+    public int getRunningTimeInSeconds() {
+        return 0;
+    }
+}

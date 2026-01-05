@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.yuanrong.m2s</groupId>
+        <artifactId>microservice</artifactId>
+        <version>1.0.0</version>
+    </parent>
+    <artifactId>microservice-function</artifactId>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>microservice-function-yuanrong</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.yuanrong.m2s</groupId>
+            <artifactId>microservice-adapter-springboot2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
+
+</project>
