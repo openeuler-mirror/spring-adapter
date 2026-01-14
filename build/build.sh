@@ -115,7 +115,7 @@ do
 done
 
 ### 拷贝安装脚本
-cp "${PROJECT_DIR}"/CI/install-adapter.sh "${OUTPUT_DIR}"
+cp "${PROJECT_DIR}"/build/install-adapter.sh "${OUTPUT_DIR}"
 
 log_info "Output spring-adapter java8 successfully"
 
