@@ -5,7 +5,7 @@
 开发者需要集成microservice-refresh的SDK
 ```
 <dependency>
-<groupId>com.yuanrong.m2s</groupId>
+<groupId>org.yuanrong.m2s</groupId>
 <artifactId>microservice-refresh</artifactId>
 <version>${version}</version>
 </dependency>
