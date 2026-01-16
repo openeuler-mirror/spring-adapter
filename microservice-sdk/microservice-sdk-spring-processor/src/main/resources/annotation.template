@@ -1,9 +1,9 @@
 package com.yuanrong.m2s.function;
 
 import com.services.runtime.Context;
-import com.yuanrong.m2s.runtime.api.runtime.ApiGTriggerEvent;
-import com.yuanrong.m2s.runtime.api.runtime.ApiGTriggerResponse;
-import api.sdk.com.yuanrong.m2s.Handler;
+import com.yuanrong.m2s.runtime.api.runtime.APIGTriggerEvent;
+import com.yuanrong.m2s.runtime.api.runtime.APIGTriggerResponse;
+import com.yuanrong.m2s.sdk.api.Handler;
 ${ImportClasses}
 
 import org.springframework.context.ApplicationContext;
@@ -12,7 +12,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class ${FunctionHandlerName} {
     private volatile ApplicationContext applicationContext;
 
-    public ApiGTriggerResponse handle(ApiGTriggerEvent event, Context context) {
+    public ApiGTriggerResponse handle(APIGTriggerEvent event, Context context) {
         this.initializer(context);
         return ((Handler) this.applicationContext.getBean("${FunctionHandlerClassName}")).handle(event, context);
     }

@@ -13,7 +13,7 @@
 
 ```java
 <dependency>
-<groupId>com.yuanrong</groupId>
+<groupId>com.yuanrong.m2s</groupId>
 <artifactId>microservice-sdk-spring-processor</artifactId>
 <version>1.0.0</version>
 </dependency>
