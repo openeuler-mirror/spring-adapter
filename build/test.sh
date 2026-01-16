@@ -16,7 +16,7 @@
 set -e
 
 BUILD_VERSION=$1
-bash build.sh "${BUILD_VERSION}"
+bash build.sh -v "${BUILD_VERSION}"
 cd script
 bash -x gen_coverage.sh
 if [ $? -ne 0 ]; then
