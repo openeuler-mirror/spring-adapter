@@ -62,7 +62,7 @@ public class Handler {
 
     public void initializer(Context context) {
         functionContext = new YuanRongContext(context);
-        adapter.initializer(functionContext, false);
+        adapter.initializer(functionContext, true);
     }
 
     /**
