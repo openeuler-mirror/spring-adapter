@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>microservice-function</artifactId>
-        <groupId>com.yuanrong.m2s</groupId>
+        <groupId>org.yuanrong.m2s</groupId>
         <version>1.0.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -13,7 +13,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.yuanrong.m2s</groupId>
+            <groupId>org.yuanrong.m2s</groupId>
             <artifactId>microservice-runtime-yuanrong</artifactId>
             <version>${project.version}</version>
         </dependency>

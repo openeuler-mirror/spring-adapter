@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.yuanrong.m2s</groupId>
+        <groupId>org.yuanrong.m2s</groupId>
         <artifactId>microservice-adapter</artifactId>
         <version>1.0.0</version>
     </parent>
@@ -20,7 +20,7 @@
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>com.yuanrong</groupId>
+            <groupId>org.yuanrong</groupId>
             <artifactId>faas-function-sdk</artifactId>
             <version>${runtime-sdk-fg.version}</version>
             <scope>compile</scope>

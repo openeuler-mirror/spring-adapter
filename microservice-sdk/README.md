@@ -49,7 +49,7 @@ public class Local {
 
 ```xml
 <dependency>
-    <groupId>com.yuanrong.m2s</groupId>
+    <groupId>org.yuanrong.m2s</groupId>
     <artifactId>microservice-sdk-functionclient-starter</artifactId>
     <version>1.0.0</version>
 </dependency>
@@ -59,7 +59,7 @@ public class Local {
 
 ```xml
 <dependency>
-    <groupId>com.yuanrong.m2s</groupId>
+    <groupId>org.yuanrong.m2s</groupId>
     <artifactId>microservice-sdk-functionclient</artifactId>
     <version>1.0.0</version>
 </dependency>
@@ -77,7 +77,7 @@ public class Local {
 // 通过LiveData函数平台API Endpoint、appCode鉴权信息构建FunctionClient
 FunctionClient functionClient = FunctionClient.newBuilder()
     .withApiEndpoint("https://apigw-beta.apache.com/api")
-    .withAppCredential(new AppCredential("com.apache.demo", "******"))
+    .withAppCredential(new AppCredential("org.apache.demo", "******"))
     .build();
 
 // 通过指定的Serverless函数（API网关触发器地址，如：/demo）Service、Method、返回值类型，Method实参列表，构建请求对象

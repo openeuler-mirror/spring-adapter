@@ -7,6 +7,6 @@
 1. 函数互调实现：
 
     ```
-   binder.api.runtime.com.yuanrong.m2s.FunctionInvokerImpl
+   binder.api.runtime.org.yuanrong.m2s.FunctionInvokerImpl
    ```
 

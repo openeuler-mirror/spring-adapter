@@ -14,7 +14,7 @@
 # limitations under the License.
 set -e
 
-groupId=com.yuanrong.m2s
+groupId=org.yuanrong.m2s
 version="v0.0.1"
 
 readonly USAGE="

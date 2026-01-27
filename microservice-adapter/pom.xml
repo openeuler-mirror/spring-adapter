@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.yuanrong.m2s</groupId>
+        <groupId>org.yuanrong.m2s</groupId>
         <artifactId>microservice</artifactId>
         <version>1.0.0</version>
     </parent>
@@ -21,7 +21,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.yuanrong.m2s</groupId>
+            <groupId>org.yuanrong.m2s</groupId>
             <artifactId>microservice-runtime-api</artifactId>
             <version>${project.version}</version>
         </dependency>

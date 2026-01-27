@@ -3,7 +3,7 @@
          xmlns="http://maven.apache.org/POM/4.0.0"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
-        <groupId>com.yuanrong.m2s</groupId>
+        <groupId>org.yuanrong.m2s</groupId>
         <artifactId>microservice-adapter</artifactId>
         <version>1.0.0</version>
     </parent>
@@ -13,7 +13,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.yuanrong.m2s</groupId>
+            <groupId>org.yuanrong.m2s</groupId>
             <artifactId>microservice-adapter-common</artifactId>
             <version>${project.version}</version>
         </dependency>

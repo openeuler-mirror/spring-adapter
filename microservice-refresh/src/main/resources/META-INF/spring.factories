@@ -1,2 +1,2 @@
 org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
-    com.yuanrong.m2s.servicerefresh.redis.RedisRefreshConfig
+    org.yuanrong.m2s.servicerefresh.redis.RedisRefreshConfig

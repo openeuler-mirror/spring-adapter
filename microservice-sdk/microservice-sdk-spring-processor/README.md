@@ -13,7 +13,7 @@
 
 ```java
 <dependency>
-<groupId>com.yuanrong.m2s</groupId>
+<groupId>org.yuanrong</groupId>
 <artifactId>microservice-sdk-spring-processor</artifactId>
 <version>1.0.0</version>
 </dependency>
@@ -27,7 +27,7 @@
 
 ### 实现接口
 
-`SDK`中提供了`com.yuanrong.sdk.api.Handler`接口，新建类实现该接口并使用`@FunctionHandler`注解标识即可开始进行业务处理。
+`SDK`中提供了`org.yuanrong.sdk.api.Handler`接口，新建类实现该接口并使用`@FunctionHandler`注解标识即可开始进行业务处理。
 参考代码。
 
 ```java
@@ -50,11 +50,11 @@ public class MyHandler implements Handler {
 使用了`@FunctionHandler`注解之后默认会生成一个该类名+"Handler"组成的函数入口类，比如在`MyHandler`类上添加该注解
 则会生成名为`MyHandlerHandler`的入口类，建议起名时结尾不带`Handler`
 ，因为会拼接。该注解支持自定义名字，比如`@FunctionHandler("Custom")`
-就会生成名为`CustomHandler`的入口类。包名暂时都是`com.yuanrong.function`。
+就会生成名为`CustomHandler`的入口类。包名暂时都是`org.yuanrong.function`。
 
 > 生成的类可以在本地查看，相对项目路径为`target/generated-sources/annotations/com/yuanrong/function`。
 
 ### 部署
 
-将函数执行入口修改为`com.yuanrong.function.`+`@FunctionHandler`所在类的类名+`Handler`+`.handle`即可。
-比如`com.yuanrong.function.CustomHandler.handle`。
+将函数执行入口修改为`org.yuanrong.function.`+`@FunctionHandler`所在类的类名+`Handler`+`.handle`即可。
+比如`org.yuanrong.function.CustomHandler.handle`。
