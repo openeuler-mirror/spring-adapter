@@ -21,6 +21,7 @@ import org.yuanrong.services.runtime.RuntimeLogger;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.yuanrong.services.runtime.action.Stream;
 
 import java.util.Collections;
 import java.util.Map;
@@ -238,5 +239,10 @@ public class ServerlessContext implements Context {
     @Override
     public void setExtraMap(Map<String, String> extraMap) {
 
+    }
+
+    @Override
+    public Stream getStream() {
+        throw new UnsupportedOperationException();
     }
 }
