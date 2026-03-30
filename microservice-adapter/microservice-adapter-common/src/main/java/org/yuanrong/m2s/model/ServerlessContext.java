@@ -22,6 +22,7 @@ import org.yuanrong.services.runtime.RuntimeLogger;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.yuanrong.services.runtime.action.Stream;
+import org.yuanrong.services.session.SessionService;
 
 import java.util.Collections;
 import java.util.Map;
@@ -243,6 +244,16 @@ public class ServerlessContext implements Context {
 
     @Override
     public Stream getStream() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override
+    public String getSessionId(){
+        return null;
+    }
+
+    @Override
+    public SessionService getSessionService() {
         throw new UnsupportedOperationException();
     }
 }
